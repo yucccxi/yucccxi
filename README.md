@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hi, I'm Chenxi Yu 👋
 
-<!--
-**yucccxi/yucccxi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring full-stack engineer based in China. Currently building [iOJ](https://github.com/yucccxi/iOJ), an online judge for programming practice.
 
-Here are some ideas to get you started:
+- 🔭 Working on **iOJ** — Java / Spring Boot backend
+- 🌱 Learning **frontend development** and full-stack engineering
+- 🧠 Interested in **backend systems, algorithms, and competitive programming**
+- 📫 Reach me via [GitHub](https://github.com/yucccxi)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+**Backend & Tools**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![MyBatis](https://img.shields.io/badge/MyBatis-B71C1C?style=flat-square&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+
+**Currently learning**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Vue](https://img.shields.io/badge/Vue_3-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+
+## Featured Project
+
+### [iOJ](https://github.com/yucccxi/iOJ)
+
+An online judge platform for coding practice and contests.
+
+- Java / Spring Boot backend
+- Automated build, test, and deployment
+- More features in progress
+
+## Contact
+
+- GitHub: [@yucccxi](https://github.com/yucccxi)
+- Email: [chenxiyu.me@gmail.com]
