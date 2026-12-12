@@ -5,13 +5,13 @@ Aspiring full-stack engineer based in China. Currently building [iOJ](https://gi
 - 🔭 Working on **iOJ** — Java / Spring Boot backend
 - 🌱 Learning **frontend development** and full-stack engineering
 - 🧠 Interested in **backend systems, algorithms, and competitive programming**
-- 📫 Reach me via [GitHub](https://github.com/yucccxi)
 
 ## Tech Stack
 
 **Languages**
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
@@ -66,5 +66,4 @@ An online judge platform for coding practice and contests.
 
 ## Contact
 
-- GitHub: [@yucccxi](https://github.com/yucccxi)
-- Email: [chenxiyu.me@gmail.com]
+- Email: [chenxiyu.me@gmail.com](mailto:chenxiyu.me@gmail.com)
