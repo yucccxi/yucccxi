@@ -15,12 +15,25 @@ Aspiring full-stack engineer based in China. Currently building [iOJ](https://gi
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-**Backend & Data**
+**Backend**
 
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
+![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=flat-square)
 ![MyBatis](https://img.shields.io/badge/MyBatis-B71C1C?style=flat-square&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white)
+![Isolate](https://img.shields.io/badge/Isolate_Sandbox-4B5563?style=flat-square)
+
+**Data & Cache**
+
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+
+**Testing & CI**
+
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 **DevOps & Tools**
 
@@ -29,12 +42,16 @@ Aspiring full-stack engineer based in China. Currently building [iOJ](https://gi
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 **Frontend (learning)**
 
 ![Vue](https://img.shields.io/badge/Vue_3-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+
+## Currently Reading
+
+- 📘 **Algorithms, 4th Edition** — Robert Sedgewick & Kevin Wayne
+- 📗 **Design Patterns: Elements of Reusable Object-Oriented Software** — Gamma, Helm, Johnson & Vlissides
 
 ## Featured Project
 
@@ -42,9 +59,10 @@ Aspiring full-stack engineer based in China. Currently building [iOJ](https://gi
 
 An online judge platform for coding practice and contests.
 
-- Java / Spring Boot backend
-- Automated build, test, and deployment
-- More features in progress
+- Java 21 / Spring Boot 4 backend with Spring Security and stateless JWT auth
+- Distributed judging: tasks dispatched over WebSocket to remote agents, with user code executed in Isolate sandboxes
+- MyBatis + MySQL persistence, OpenAPI docs, and a Python pytest suite covering API, protocol, and stress tests
+- Automated build, test, and deployment via GitHub Actions (systemd + Nginx)
 
 ## Contact
 
