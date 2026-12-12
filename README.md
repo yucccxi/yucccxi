@@ -1,10 +1,6 @@
 # Hi, I'm Chenxi Yu 👋
 
-Aspiring full-stack engineer based in China. Currently building [iOJ](https://github.com/yucccxi/iOJ), an online judge for programming practice.
-
-- 🔭 Working on **iOJ** — Java / Spring Boot backend
-- 🌱 Learning **frontend development** and full-stack engineering
-- 🧠 Interested in **backend systems, algorithms, and competitive programming**
+I'm a backend-focused developer based in China, currently building [iOJ](https://github.com/yucccxi/iOJ), an online judge with a Java / Spring Boot backend and distributed, sandboxed judging. My main interests are backend systems, algorithms, and competitive programming. Lately I've been studying design patterns, system design, and UI/UX design, while learning frontend development to become a full-stack engineer.
 
 ## Tech Stack
 
